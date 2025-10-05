@@ -1,0 +1,963 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : '33c6a70e967821d9dbf79435f2870daa',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/33c6a70e967821d9dbf79435f2870daa/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>दीपावली की शुभकामनाएं</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c0c2e, #1a1a4a);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            position: relative;
+            z-index: 10;
+        }
+        
+        h1 {
+            color: #ffd700;
+            margin-bottom: 20px;
+            font-size: 2.8rem;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+            font-weight: bold;
+        }
+        
+        .gif-container {
+            margin: 20px auto;
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.7);
+            animation: pulse 3s infinite alternate;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            border: 3px solid rgba(255, 215, 0, 0.5);
+            position: relative;
+        }
+        
+        .gif-container::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ffd700, #ff9800, #ff5722, #ffd700);
+            z-index: -1;
+            animation: rotate 10s linear infinite;
+            opacity: 0.7;
+        }
+        
+        .gif-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            }
+            100% {
+                box-shadow: 0 0 40px rgba(255, 215, 0, 0.9), 0 0 60px rgba(255, 215, 0, 0.7);
+            }
+        }
+        
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .message {
+            margin: 25px 0;
+            font-size: 1.3rem;
+            line-height: 1.7;
+            color: #ffd700;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+        }
+        
+        .personal-greeting {
+            font-size: 1.5rem;
+            color: #ff9800;
+            margin: 15px 0;
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(255, 152, 0, 0.7);
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            0% {
+                text-shadow: 0 0 5px rgba(255, 152, 0, 0.7);
+            }
+            100% {
+                text-shadow: 0 0 15px rgba(255, 152, 0, 1), 0 0 20px rgba(255, 152, 0, 0.8);
+            }
+        }
+        
+        .input-section {
+            margin: 30px 0;
+        }
+        
+        .input-section h3 {
+            margin-bottom: 15px;
+            color: #ffd700;
+            font-size: 1.4rem;
+        }
+        
+        .name-input {
+            width: 100%;
+            max-width: 300px;
+            padding: 14px 18px;
+            border: none;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.12);
+            color: white;
+            font-size: 1.1rem;
+            text-align: center;
+            outline: none;
+            margin-bottom: 20px;
+            border: 2px solid rgba(255, 215, 0, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .name-input:focus {
+            border-color: #ffd700;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .name-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .generate-btn, .okay-btn {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            color: white;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 87, 34, 0.5);
+            font-weight: bold;
+        }
+        
+        .generate-btn:hover, .okay-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 87, 34, 0.7);
+        }
+        
+        .whatsapp-section {
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .whatsapp-section h3 {
+            margin-bottom: 15px;
+            color: #ffd700;
+            font-size: 1.4rem;
+        }
+        
+        .whatsapp-share-btn {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            border: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px auto;
+            width: 100%;
+            max-width: 300px;
+        }
+        
+        .whatsapp-share-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.7);
+        }
+        
+        .whatsapp-logo {
+            font-size: 1.8rem;
+        }
+        
+        .other-options {
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .other-options h4 {
+            margin-bottom: 15px;
+            color: #ffd700;
+            font-size: 1.2rem;
+        }
+        
+        .share-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        
+        .share-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 215, 0, 0.4);
+            border-radius: 15px;
+            padding: 15px;
+            width: 100px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .share-btn:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #ffd700;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+        }
+        
+        .share-icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+        
+        .whatsapp-icon {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+            color: #25D366;
+        }
+        
+        .share-text {
+            font-size: 0.9rem;
+            color: #ffd700;
+        }
+        
+        .generated-link {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            word-break: break-all;
+            margin-bottom: 15px;
+            border: 1px dashed rgba(255, 215, 0, 0.5);
+            display: none;
+        }
+        
+        .copy-btn {
+            background: linear-gradient(135deg, #4caf50, #2e7d32);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: none;
+        }
+        
+        .copy-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.5);
+        }
+        
+        .show-more-btn {
+            background: transparent;
+            color: #ffd700;
+            border: 2px solid #ffd700;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+        
+        .show-more-btn:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .diya {
+            position: absolute;
+            width: 45px;
+            height: 45px;
+            background: radial-gradient(circle, #ff9800, #ff5722);
+            border-radius: 50% 50% 40% 40%;
+            box-shadow: 0 0 25px #ff9800;
+            z-index: 1;
+        }
+        
+        .diya::before {
+            content: '';
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 25px;
+            background: #ffd700;
+            border-radius: 50% 50% 20% 20%;
+            box-shadow: 0 0 20px #ffd700;
+            animation: flicker 1.5s infinite alternate;
+        }
+        
+        @keyframes flicker {
+            0%, 100% {
+                opacity: 1;
+                transform: translateX(-50%) scaleY(1);
+            }
+            50% {
+                opacity: 0.8;
+                transform: translateX(-50%) scaleY(1.1);
+            }
+        }
+        
+        .firework {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            box-shadow: 0 0 12px 3px #ffd700;
+            z-index: 1;
+        }
+        
+        .flowers {
+            position: absolute;
+            font-size: 28px;
+            z-index: 1;
+            opacity: 0.8;
+        }
+        
+        .om-symbol {
+            position: absolute;
+            font-size: 40px;
+            color: rgba(255, 215, 0, 0.3);
+            z-index: 0;
+        }
+        
+        .firecracker {
+            position: absolute;
+            width: 8px;
+            height: 25px;
+            background: linear-gradient(to bottom, #ff5722, #ff9800);
+            border-radius: 4px;
+            z-index: 1;
+        }
+        
+        .spark {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #ffd700;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #ffd700;
+            z-index: 1;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .gif-container {
+                width: 260px;
+                height: 260px;
+            }
+            
+            .message {
+                font-size: 1.1rem;
+            }
+            
+            .button-group {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .share-buttons {
+                gap: 10px;
+            }
+            
+            .share-btn {
+                width: 80px;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>दीपावली की शुभकामनाएं</h1>
+        
+        <div class="gif-container">
+            <!-- Lakshmi GIF from your GitHub -->
+            <img src="https://raw.githubusercontent.com/ankit956-del/Laxmi/6a10a4872c4903f9a64503f02430b8c3f30cefaf/laxmi.gif.gif" alt="लक्ष्मी देवी">
+        </div>
+        
+        <div class="message">
+            <p>माँ लक्ष्मी आपको धन, समृद्धि और सुख-शांति प्रदान करें।</p>
+            <p>आपको और आपके परिवार को दीपावली की हार्दिक शुभकामनाएं!</p>
+        </div>
+        
+        <div id="personalGreeting" class="personal-greeting"></div>
+        
+        <div class="input-section" id="inputSection">
+            <h3>अपना नाम दर्ज करें</h3>
+            <input type="text" class="name-input" placeholder="यहाँ अपना नाम लिखें" id="nameInput">
+            <div class="button-group">
+                <button class="generate-btn" id="generateBtn">लिंक बनाएं</button>
+                <button class="okay-btn" id="okayBtn">ओके</button>
+            </div>
+        </div>
+        
+        <!-- WhatsApp Share Section (Shows directly after name entry) -->
+        <div class="whatsapp-section" id="whatsappSection">
+            <h3>WhatsApp पर शेयर करें</h3>
+            <button class="whatsapp-share-btn" id="whatsappDirectShare">
+                <span class="whatsapp-logo">💚</span>
+                WhatsApp पर शेयर करें
+            </button>
+            
+            <button class="show-more-btn" id="showMoreBtn">अन्य विकल्प दिखाएं</button>
+        </div>
+        
+        <!-- Other Sharing Options (Hidden by default) -->
+        <div class="other-options" id="otherOptions">
+            <h4>अन्य शेयर विकल्प</h4>
+            <div class="generated-link" id="generatedLink"></div>
+            <button class="copy-btn" id="copyBtn">लिंक कॉपी करें</button>
+            
+            <div class="share-buttons">
+                <div class="share-btn" id="facebookShare">
+                    <div class="share-icon">👥</div>
+                    <div class="share-text">Facebook</div>
+                </div>
+                <div class="share-btn" id="telegramShare">
+                    <div class="share-icon">✈️</div>
+                    <div class="share-text">Telegram</div>
+                </div>
+                <div class="share-btn" id="otherShare">
+                    <div class="share-icon">📤</div>
+                    <div class="share-text">अन्य</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const nameInput = document.getElementById('nameInput');
+            const generateBtn = document.getElementById('generateBtn');
+            const okayBtn = document.getElementById('okayBtn');
+            const whatsappSection = document.getElementById('whatsappSection');
+            const otherOptions = document.getElementById('otherOptions');
+            const generatedLink = document.getElementById('generatedLink');
+            const copyBtn = document.getElementById('copyBtn');
+            const personalGreeting = document.getElementById('personalGreeting');
+            const inputSection = document.getElementById('inputSection');
+            const whatsappDirectShare = document.getElementById('whatsappDirectShare');
+            const showMoreBtn = document.getElementById('showMoreBtn');
+            
+            // Share buttons
+            const facebookShare = document.getElementById('facebookShare');
+            const telegramShare = document.getElementById('telegramShare');
+            const otherShare = document.getElementById('otherShare');
+            
+            let currentShareUrl = '';
+            
+            // Create decorative elements
+            createDiyas();
+            createFireworks();
+            createFlowers();
+            createOmSymbols();
+            
+            generateBtn.addEventListener('click', function() {
+                generateAndShowWhatsApp();
+            });
+            
+            okayBtn.addEventListener('click', function() {
+                generateAndShowWhatsApp();
+            });
+            
+            function generateAndShowWhatsApp() {
+                const name = nameInput.value.trim();
+                
+                if (name === '') {
+                    alert('कृपया अपना नाम दर्ज करें');
+                    return;
+                }
+                
+                // Create enhanced firecracker effect
+                createEnhancedFirecrackerEffect();
+                
+                // Generate a unique URL
+                const baseUrl = window.location.href.split('?')[0];
+                const uniqueId = generateUniqueId();
+                currentShareUrl = `${baseUrl}?greeting=${uniqueId}&from=${encodeURIComponent(name)}`;
+                
+                // Show WhatsApp section directly
+                whatsappSection.style.display = 'block';
+                inputSection.style.display = 'none';
+                
+                // Scroll to the WhatsApp section
+                whatsappSection.scrollIntoView({ behavior: 'smooth' });
+            }
+            
+            // WhatsApp Direct Share Button
+            whatsappDirectShare.addEventListener('click', function() {
+                if (currentShareUrl) {
+                    const message = `दीपावली की शुभकामनाएं! इस लिंक पर क्लिक करें: ${currentShareUrl}`;
+                    const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappUrl, '_blank');
+                }
+            });
+            
+            // Show More Options
+            showMoreBtn.addEventListener('click', function() {
+                otherOptions.style.display = 'block';
+                generatedLink.textContent = currentShareUrl;
+                generatedLink.style.display = 'block';
+                copyBtn.style.display = 'block';
+                showMoreBtn.style.display = 'none';
+            });
+            
+            copyBtn.addEventListener('click', function() {
+                const textToCopy = generatedLink.textContent;
+                
+                // Create a temporary textarea to copy text
+                const textarea = document.createElement('textarea');
+                textarea.value = textToCopy;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                
+                // Show confirmation
+                const originalText = copyBtn.textContent;
+                copyBtn.textContent = 'कॉपी हो गया!';
+                setTimeout(() => {
+                    copyBtn.textContent = originalText;
+                }, 2000);
+            });
+            
+            // Facebook Share
+            facebookShare.addEventListener('click', function() {
+                if (currentShareUrl) {
+                    const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(currentShareUrl)}`;
+                    window.open(facebookUrl, '_blank', 'width=600,height=400');
+                }
+            });
+            
+             // Telegram Share
+            telegramShare.addEventListener('click', function() {
+                if (currentShareUrl) {
+                    const message = `दीपावली की शुभकामनाएं! इस लिंक पर क्लिक करें: ${currentShareUrl}`;
+                    const telegramUrl = `https://t.me/share/url?url=${encodeURIComponent(currentShareUrl)}&text=${encodeURIComponent(message)}`;
+                    window.open(telegramUrl, '_blank');
+                }
+            });
+            
+            // Other Apps Share (Native Share API)
+            otherShare.addEventListener('click', function() {
+                if (currentShareUrl) {
+                    const message = `दीपावली की शुभकामनाएं! इस लिंक पर क्लिक करें: ${currentShareUrl}`;
+                    
+                    // Check if Web Share API is supported
+                    if (navigator.share) {
+                        navigator.share({
+                            title: 'दीपावली की शुभकामनाएं',
+                            text: message,
+                            url: currentShareUrl,
+                        })
+                        .then(() => console.log('सफलतापूर्वक साझा किया गया'))
+                        .catch((error) => console.log('साझा करने में त्रुटि:', error));
+                    } else {
+                        // Fallback: Copy to clipboard
+                        const textarea = document.createElement('textarea');
+                        textarea.value = message;
+                        document.body.appendChild(textarea);
+                        textarea.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(textarea);
+                        alert('लिंक कॉपी हो गया है, आप इसे किसी भी ऐप में पेस्ट कर सकते हैं');
+                    }
+                }
+            });
+            
+            // Check if page was opened with greeting parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const greetingId = urlParams.get('greeting');
+            const fromName = urlParams.get('from');
+            
+            if (greetingId && fromName) {
+                // Show personalized greeting
+                personalGreeting.innerHTML = `Happy Diwali from ${decodeURIComponent(fromName)}!`;
+                document.querySelector('.message').innerHTML = `
+                    <p>यह त्योहार आपके जीवन में खुशियाँ, समृद्धि और सफलता लेकर आए।</p>
+                    <p>माँ लक्ष्मी की कृपा सदैव आप पर बनी रहे!</p>
+                `;
+                
+                // Hide input section
+                inputSection.style.display = 'none';
+                
+                // Create enhanced firecracker effect
+                setTimeout(() => {
+                    createEnhancedFirecrackerEffect();
+                }, 1000);
+            }
+            
+            // Helper function to generate a unique ID
+            function generateUniqueId() {
+                return Math.random().toString(36).substring(2, 15) + Math.random().toString(36).substring(2, 15);
+            }
+            
+            // Create decorative diyas
+            function createDiyas() {
+                const diyaCount = 10;
+                for (let i = 0; i < diyaCount; i++) {
+                    const diya = document.createElement('div');
+                    diya.className = 'diya';
+                    
+                    // Random position
+                    const left = Math.random() * 100;
+                    const bottom = Math.random() * 20;
+                    
+                    diya.style.left = `${left}%`;
+                    diya.style.bottom = `${bottom}%`;
+                    
+                    document.body.appendChild(diya);
+                }
+            }
+            
+            // Create decorative fireworks
+            function createFireworks() {
+                const fireworkCount = 30;
+                for (let i = 0; i < fireworkCount; i++) {
+                    const firework = document.createElement('div');
+                    firework.className = 'firework';
+                    
+                    // Random position
+                    const left = Math.random() * 100;
+                    const top = Math.random() * 100;
+                    
+                    firework.style.left = `${left}%`;
+                    firework.style.top = `${top}%`;
+                    
+                    // Random color
+                    const colors = ['#ffd700', '#ff9800', '#ff5722', '#4caf50', '#2196f3', '#9C27B0', '#E91E63'];
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    firework.style.boxShadow = `0 0 12px 3px ${color}`;
+                    
+                    document.body.appendChild(firework);
+                    
+                    // Animate fireworks
+                    animateFirework(firework);
+                }
+            }
+            
+            // Create decorative flowers
+            function createFlowers() {
+                const flowerCount = 15;
+                const flowerChars = ['✿', '❀', '❁', '🌸', '🌺', '🌼', '🌷', '💮'];
+                
+                for (let i = 0; i < flowerCount; i++) {
+                    const flower = document.createElement('div');
+                    flower.className = 'flowers';
+                    flower.textContent = flowerChars[Math.floor(Math.random() * flowerChars.length)];
+                    
+                    // Random position
+                    const left = Math.random() * 100;
+                    const top = Math.random() * 100;
+                    
+                    flower.style.left = `${left}%`;
+                    flower.style.top = `${top}%`;
+                    
+                    // Random color
+                    const colors = ['#ff69b4', '#ffd700', '#ff9800', '#4caf50', '#e91e63'];
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    flower.style.color = color;
+                    
+                    document.body.appendChild(flower);
+                    
+                    // Animate flowers
+                    animateFlower(flower);
+                }
+            }
+            
+            // Create Om symbols
+            function createOmSymbols() {
+                const omCount = 12;
+                for (let i = 0; i < omCount; i++) {
+                    const om = document.createElement('div');
+                    om.className = 'om-symbol';
+                    om.textContent = 'ॐ';
+                    
+                    // Random position
+                    const left = Math.random() * 100;
+                    const top = Math.random() * 100;
+                    
+                    om.style.left = `${left}%`;
+                    om.style.top = `${top}%`;
+                    
+                    // Random size
+                    const size = 20 + Math.random() * 40;
+                    om.style.fontSize = `${size}px`;
+                    
+                    // Random rotation
+                    const rotation = Math.random() * 360;
+                    om.style.transform = `rotate(${rotation}deg)`;
+                    
+                    document.body.appendChild(om);
+                }
+            }
+            
+            // Create enhanced firecracker effect
+            function createEnhancedFirecrackerEffect() {
+                const firecrackerCount = 45;
+                
+                for (let i = 0; i < firecrackerCount; i++) {
+                    setTimeout(() => {
+                        const firecracker = document.createElement('div');
+                        firecracker.className = 'firecracker';
+                        
+                        // Random position
+                        const left = 10 + Math.random() * 80;
+                        const bottom = -10;
+                        
+                        firecracker.style.left = `${left}%`;
+                        firecracker.style.bottom = `${bottom}%`;
+                        
+                        document.body.appendChild(firecracker);
+                        
+                        // Animate firecracker
+                        animateFirecracker(firecracker);
+                    }, i * 100);
+                }
+            }
+            
+            // Animate individual firework
+            function animateFirework(firework) {
+                let scale = 0.5;
+                let opacity = 1;
+                let growing = true;
+                
+                const animate = () => {
+                    if (growing) {
+                        scale += 0.02;
+                        if (scale >= 1.5) {
+                            growing = false;
+                        }
+                    } else {
+                        scale -= 0.02;
+                        opacity -= 0.02;
+                        if (opacity <= 0) {
+                            // Reset firework
+                            scale = 0.5;
+                            opacity = 1;
+                            growing = true;
+                            
+                            // Move to new random position
+                            const left = Math.random() * 100;
+                            const top = Math.random() * 100;
+                            firework.style.left = `${left}%`;
+                            firework.style.top = `${top}%`;
+                        }
+                    }
+                    
+                    firework.style.transform = `scale(${scale})`;
+                    firework.style.opacity = opacity;
+                    
+                    requestAnimationFrame(animate);
+                };
+                
+                animate();
+            }
+            
+            // Animate individual flower
+            function animateFlower(flower) {
+                let scale = 0.8;
+                let growing = true;
+                
+                const animate = () => {
+                    if (growing) {
+                        scale += 0.01;
+                        if (scale >= 1.2) {
+                            growing = false;
+                        }
+                    } else {
+                        scale -= 0.01;
+                        if (scale <= 0.8) {
+                            growing = true;
+                        }
+                    }
+                    
+                    flower.style.transform = `scale(${scale}) rotate(${scale * 10}deg)`;
+                    
+                    requestAnimationFrame(animate);
+                };
+                
+                animate();
+            }
+            
+            // Animate firecracker
+            function animateFirecracker(firecracker) {
+                let bottom = -10;
+                const targetBottom = 10 + Math.random() * 30;
+                const left = parseFloat(firecracker.style.left);
+                const speed = 2 + Math.random() * 2;
+                
+                const animate = () => {
+                    bottom += speed;
+                    firecracker.style.bottom = `${bottom}%`;
+                    
+                    if (bottom < targetBottom) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        // Explode into enhanced sparks
+                        createEnhancedSparks(left, bottom);
+                        document.body.removeChild(firecracker);
+                    }
+                };
+                
+                animate();
+            }
+            
+            // Create enhanced sparks for firecracker explosion
+            function createEnhancedSparks(left, bottom) {
+                const sparkCount = 60;
+                
+                for (let i = 0; i < sparkCount; i++) {
+                    const spark = document.createElement('div');
+                    spark.className = 'spark';
+                    
+                    spark.style.left = `${left}%`;
+                    spark.style.bottom = `${bottom}%`;
+                    
+                    // Random color for sparks
+                    const colors = ['#ffd700', '#ff9800', '#ff5722', '#4caf50', '#2196f3', '#9C27B0'];
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    spark.style.background = color;
+                    spark.style.boxShadow = `0 0 8px ${color}`;
+                    
+                    document.body.appendChild(spark);
+                    
+                    // Animate spark
+                    animateSpark(spark);
+                }
+            }
+            
+            // Animate individual spark
+            function animateSpark(spark) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 2 + Math.random() * 4;
+                let vx = Math.cos(angle) * speed;
+                let vy = Math.sin(angle) * speed;
+                
+                let left = parseFloat(spark.style.left);
+                let bottom = parseFloat(spark.style.bottom);
+                let opacity = 1;
+                
+                const animate = () => {
+                    left += vx;
+                    bottom += vy;
+                    vy -= 0.08;
+                    opacity -= 0.015;
+                    
+                    spark.style.left = `${left}%`;
+                    spark.style.bottom = `${bottom}%`;
+                    spark.style.opacity = opacity;
+                    
+                    if (opacity > 0) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        if (spark.parentNode) {
+                            document.body.removeChild(spark);
+                        }
+                    }
+                };
+                
+                animate();
+            }
+        });
+    </script>
+</body>
+</html>
+
+<script type="text/javascript">
+	atOptions = {
+		'key' : '33c6a70e967821d9dbf79435f2870daa',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/33c6a70e967821d9dbf79435f2870daa/invoke.js"></script>
+            
